@@ -12,6 +12,11 @@ A modernized Windows 11 virtual webcam app built for clean **720p / 1080p / 1440
 - **Studio Telemetry:** Real-time frame budget bar, live camera/output status tiles, and a studio histogram.
 - **Hotkeys:** `Ctrl+Alt+H` to hide/show the camera and `Ctrl+Alt+F` to trigger autofocus.
 
+## Follow & Subscribe
+Enjoying **HighRes**? Subscribe to **KarranExplains** on YouTube for more tech fixes, AI workflows, and PC guides:
+
+[![Subscribe on YouTube](https://img.shields.io/badge/Subscribe_on_YouTube-KarranExplains-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KarranExplains)
+
 ## Quick Setup (Windows 11)
 1. Build the release binaries with Rust:
    ```powershell
